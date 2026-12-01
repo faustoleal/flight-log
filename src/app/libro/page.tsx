@@ -2,7 +2,7 @@ import Sidebar from "../../components/ui/Sidebar";
 import Topbar from "../../components/ui/Topbar";
 import LibroPage from "@/src/components/views/LibroPage";
 
-export default function Home() {
+export default function Libro() {
   return (
     <main className="min-h-screen flex bg-[#f4f2ed]">
       <Sidebar />
