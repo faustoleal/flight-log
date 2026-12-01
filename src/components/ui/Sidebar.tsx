@@ -6,6 +6,7 @@ import {
   ShieldCheck,
   Compass,
   Table2,
+  PlaneIcon,
   Clock3,
   BarChart3,
 } from "lucide-react";
@@ -14,6 +15,7 @@ import Link from "next/link";
 export const navItems = [
   { id: "home", route: "/", label: "Inicio", icon: Compass },
   { id: "flights", route: "/libro", label: "Mis vuelos", icon: Table2 },
+  { id: "aviones", route: "/aviones", label: "Mis aviones", icon: PlaneIcon },
   { id: "totals", route: "/totales", label: "Totales", icon: Clock3 },
   { id: "analytics", route: "/analisis", label: "Analítica", icon: BarChart3 },
 ];
