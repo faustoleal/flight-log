@@ -6,7 +6,7 @@ import { Panel } from "../ui/Panel";
 
 const AnalyticsPage = () => {
   return (
-    <section className="content-view">
+    <section className="max-w-[1190px] m-auto px-[6%] py-[54px]">
       <Header
         span="DATOS DE VUELO"
         title="Analítica"
