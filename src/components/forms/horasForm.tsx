@@ -1,4 +1,4 @@
-import { Camera, Check } from "lucide-react";
+import { Check } from "lucide-react";
 
 const HorasForm = () => {
   return (
