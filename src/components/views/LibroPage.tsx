@@ -1,9 +1,17 @@
 "use client";
 
 import { useState } from "react";
-import { CalendarDays, ChevronLeft, ChevronRight, Search } from "lucide-react";
+import {
+  CalendarDays,
+  ChevronLeft,
+  ChevronRight,
+  Search,
+  X,
+  Plus,
+} from "lucide-react";
 import Header from "../ui/Header";
 import { Table } from "../ui/Table";
+import HorasForm from "../forms/horasForm";
 
 const flights = [
   {
@@ -250,6 +258,7 @@ const flights = [
 
 export function LibroPage() {
   const [page, setPage] = useState(1);
+  const [formOpen, setFormOpen] = useState(false);
 
   return (
     <section className="max-w-[1190px] m-auto px-[6%] py-[54px]">
@@ -258,12 +267,21 @@ export function LibroPage() {
         title="Mis vuelos"
         subtitle="Todos tus vuelos, en un solo lugar"
         button={
-          <button className="primary-btn">
-            <span>+</span> Añadir vuelo
+          <button
+            className="primary-btn inline-flex items-center justify-center gap-2"
+            type="button"
+            onClick={() => setFormOpen((open) => !open)}
+            aria-expanded={formOpen}
+            aria-controls="horas-form"
+          >
+            {formOpen ? <X size={17} /> : <Plus size={17} />}
+            {formOpen ? "Cerrar formulario" : "Añadir hora"}
           </button>
         }
       />
-      <div className="flex gap-[10px] mb-[13px]">
+      {formOpen && <HorasForm />}
+
+      <div className="flex gap-[10px] mb-[13px] my-2">
         <div className="flex-1 m-w-[330px] flex gap-[9px] items-center py-[10px] px-[13px] border border-[var(--border)] bg-[var(--card)] text-[#929795]">
           <Search size={16} />
           <input
