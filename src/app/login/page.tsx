@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import LoginView from "../../components/views/LoginView";
+import AuthView from "../../components/views/AuthView";
 
 export const metadata: Metadata = {
   title: "Iniciar sesión — Aerlog",
@@ -7,5 +7,5 @@ export const metadata: Metadata = {
 };
 
 export default function LoginPage() {
-  return <LoginView mode="login" />;
+  return <AuthView mode="login" />;
 }
