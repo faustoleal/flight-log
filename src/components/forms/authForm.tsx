@@ -1,10 +1,10 @@
 import { ArrowRight } from "lucide-react";
 
-interface LoginFormProps {
+interface AuthFormProps {
   isRegister: boolean;
 }
 
-const LoginForm = ({ isRegister }: LoginFormProps) => {
+const AuthForm = ({ isRegister }: AuthFormProps) => {
   return (
     <form
       className="mt-6 flex flex-col gap-4"
@@ -90,4 +90,4 @@ const LoginForm = ({ isRegister }: LoginFormProps) => {
   );
 };
 
-export default LoginForm;
+export default AuthForm;
