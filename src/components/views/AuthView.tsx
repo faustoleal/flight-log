@@ -2,13 +2,13 @@
 
 import Link from "next/link";
 import { ArrowLeft, Plane, PlaneTakeoff } from "lucide-react";
-import LoginForm from "../forms/loginForm";
+import AuthForm from "../forms/authForm";
 
-type LoginViewProps = {
+type AuthViewProps = {
   mode: "login" | "register";
 };
 
-const LoginView = ({ mode }: LoginViewProps) => {
+const AuthView = ({ mode }: AuthViewProps) => {
   const isRegister = mode === "register";
 
   return (
@@ -86,7 +86,7 @@ const LoginView = ({ mode }: LoginViewProps) => {
               : "Inicia sesión para continuar con tu bitácora de vuelo."}
           </p>
 
-          <LoginForm isRegister={mode === "register"} />
+          <AuthForm isRegister={mode === "register"} />
 
           <p className="mt-7 text-center text-sm text-muted-foreground">
             {isRegister ? "¿Ya tienes cuenta?" : "¿Todavía no tienes cuenta?"}{" "}
@@ -103,4 +103,4 @@ const LoginView = ({ mode }: LoginViewProps) => {
   );
 };
 
-export default LoginView;
+export default AuthView;
