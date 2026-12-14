@@ -1,16 +1,22 @@
-import { ChevronRight, LogOut } from "lucide-react";
+"use client";
 
-const Topbar = () => {
+import { ChevronRight, LogOut, Menu } from "lucide-react";
+
+interface TopbarProps {
+  onOpenMenu: () => void;
+}
+
+const Topbar = ({ onOpenMenu }: TopbarProps) => {
   return (
-    <header className="h-[73px] w-full flex items-center justify-between px-[42px] border-b border-[#dedbd4] bg-[#fffefc]">
-      {/* <button
-            className="menu-trigger"
-            onClick={() => setMenuOpen(true)}
-            aria-label="Abrir menú"
-          >
-            <Menu size={20} />
-          </button> */}
-      <div className="flex gap-3 items-center text-[#a2a4a0] font-['Courier_New' ,monospace] text-[10px] tracking-[0.08em] font-[Courier_New,monospace]">
+    <header className="h-[73px] w-full flex items-center justify-between px-4 min-[800px]:px-[42px] border-b border-[#dedbd4] bg-[#fffefc]">
+      <div className="flex gap-3 items-center text-[#a2a4a0]  text-[10px] tracking-[0.08em] font-mono">
+        <button
+          className="border-0 bg-transparent text-foreground min-[800px]:hidden"
+          onClick={onOpenMenu}
+          aria-label="Abrir menú"
+        >
+          <Menu size={20} />
+        </button>
         <span>AERLOG</span>
         <span>/</span>
         <b className="text-[#344555] font-normal">Mis Vuelos</b>
