@@ -3,6 +3,8 @@
 @theme inline {
   --font-sans: "Arial", "Helvetica Neue", sans-serif;
   --font-mono: "Courier New", monospace;
+  --mono-tracking: 0.14em;
+  --text-9: 9px;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: var(--primary);
@@ -12,6 +14,8 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
   --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: #edf1ef;
   --radius-lg: 1rem;
 }
 
@@ -25,6 +29,7 @@
   --muted-foreground: #77818a;
   --border: #ddd9d0;
   --ring: #bf8a3b;
+  --sidebar: #172737;
 }
 
 *,
@@ -166,13 +171,14 @@ button {
 .table-card {
   overflow-x: auto;
 }
+
 /* table {
   width: 100%;
   border-collapse: collapse;
   font-size: 12px;
   min-width: 700px;
 } */
-th {
+/* th {
   padding: 15px 19px;
   text-align: left;
   color: #9b9f9d;
@@ -208,7 +214,7 @@ td:nth-child(2) {
     12px "Courier New",
     monospace;
   color: #354a58;
-}
+} */
 .flight-badge {
   background: #edf3ee;
   color: #5d876d;

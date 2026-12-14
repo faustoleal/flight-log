@@ -1,15 +1,11 @@
-import Sidebar from "../../components/ui/Sidebar";
-import Topbar from "../../components/ui/Topbar";
-import LibroPage from "@/src/components/views/LibroPage";
+import type { Metadata } from "next";
+import Views from "../../components/views/Views";
 
-export default function Libro() {
-  return (
-    <main className="min-h-screen flex bg-[#f4f2ed]">
-      <Sidebar />
-      <div className="w-full min-[850px]:w-[calc(100%_-_246px)] min-w-[0]">
-        <Topbar />
-        <LibroPage />
-      </div>
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Libro de Vuelo",
+  description: "Tu libro de vuelo de forma digital.",
+};
+
+export default function LibroPage() {
+  return <Views view="libro" />;
 }

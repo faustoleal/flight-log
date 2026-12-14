@@ -1,15 +1,11 @@
-import Sidebar from "../../components/ui/Sidebar";
-import Topbar from "../../components/ui/Topbar";
-import TotalesPage from "../../components/views/TotalesPage";
+import type { Metadata } from "next";
+import Views from "../../components/views/Views";
 
-export default function Totales() {
-  return (
-    <main className="min-h-screen flex bg-[#f4f2ed]">
-      <Sidebar />
-      <div className="flex-1 min-w-[0]">
-        <Topbar />
-        <TotalesPage />
-      </div>
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Totales",
+  description: "Revisa tus horas, y como los llevaste a cabo.",
+};
+
+export default function TotalesPage() {
+  return <Views view="totales" />;
 }

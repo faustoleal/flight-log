@@ -1,15 +1,11 @@
-import Sidebar from "../components/ui/Sidebar";
-import Topbar from "../components/ui/Topbar";
-import HomePage from "../components/views/HomePage";
+import type { Metadata } from "next";
+import Views from "../components/views/Views";
 
-export default function Home() {
-  return (
-    <main className="min-h-screen flex bg-[var(--background)]">
-      <Sidebar />
-      <div className="flex-1 min-w-[0]">
-        <Topbar />
-        <HomePage />
-      </div>
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Aerlog",
+  description: "Lleva un registro de tus horas de vuelo.",
+};
+
+export default function HomePage() {
+  return <Views view="inicio" />;
 }

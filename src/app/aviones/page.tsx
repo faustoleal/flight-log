@@ -1,15 +1,11 @@
-import AvionesPage from "@/src/components/views/AvionesPage";
-import Sidebar from "../../components/ui/Sidebar";
-import Topbar from "../../components/ui/Topbar";
+import type { Metadata } from "next";
+import Views from "../../components/views/Views";
 
-export default function Aviones() {
-  return (
-    <main className="min-h-screen flex bg-[#f4f2ed]">
-      <Sidebar />
-      <div className="w-full min-[850px]:w-[calc(100%_-_246px)] min-w-[0]">
-        <Topbar />
-        <AvionesPage />
-      </div>
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Mis aviones",
+  description: "Listado de los aviones que volaste.",
+};
+
+export default function AvionesPage() {
+  return <Views view="aviones" />;
 }

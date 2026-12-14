@@ -1,15 +1,11 @@
-import Sidebar from "../../components/ui/Sidebar";
-import Topbar from "../../components/ui/Topbar";
-import AnalyticsPAge from "../../components/views/AnalyticsPage";
+import type { Metadata } from "next";
+import Views from "../../components/views/Views";
 
-export default function Analisis() {
-  return (
-    <main className="min-h-screen flex bg-[#f4f2ed]">
-      <Sidebar />
-      <div className="flex-1 min-w-[0]">
-        <Topbar />
-        <AnalyticsPAge />
-      </div>
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Analisis",
+  description: "Analisis detallado de tus horas registradas.",
+};
+
+export default function LoginPage() {
+  return <Views view="analisis" />;
 }
