@@ -20,7 +20,7 @@ const HorasForm = () => {
         </span>
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-4">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <label className="grid gap-2 text-sm font-medium text-[#354553]">
           Fecha
           <input
@@ -145,7 +145,7 @@ const HorasForm = () => {
       <h1 className="flex w-full min-h-11 items-center font-serif text-2xl text-[#203548]">
         Discriminación tiempos
       </h1>
-      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         <div className="flex w-full text-sm items-stretch overflow-hidden rounded-md border border-[#d9d6ce] bg-white divide-x divide-[#aeb6ad] focus-within:border-[##d9d6ce]">
           <label
             htmlFor="instructor"
