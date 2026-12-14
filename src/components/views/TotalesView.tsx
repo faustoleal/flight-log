@@ -11,7 +11,7 @@ import TotalCard from "../ui/TotalCard";
 import { Panel } from "../ui/Panel";
 import Header from "../ui/Header";
 
-const TotalesPage = () => {
+const TotalesView = () => {
   return (
     <section className="max-w-[1190px] py-[54px] px-[6%] m-auto">
       <Header
@@ -119,4 +119,4 @@ const TotalesPage = () => {
   );
 };
 
-export default TotalesPage;
+export default TotalesView;

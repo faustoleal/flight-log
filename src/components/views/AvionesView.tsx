@@ -42,7 +42,7 @@ const initialAircraft: Aircraft[] = [
   },
 ];
 
-const AvionesPage = () => {
+const AvionesView = () => {
   const [aircraft, setAircraft] = useState(initialAircraft);
   const [formOpen, setFormOpen] = useState(false);
 
@@ -139,4 +139,4 @@ const AvionesPage = () => {
   );
 };
 
-export default AvionesPage;
+export default AvionesView;

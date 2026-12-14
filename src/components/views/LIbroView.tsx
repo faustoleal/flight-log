@@ -256,7 +256,7 @@ const flights = [
   },
 ];
 
-export function LibroPage() {
+export function LibroView() {
   const [page, setPage] = useState(1);
   const [formOpen, setFormOpen] = useState(false);
 
@@ -399,4 +399,4 @@ export function LibroPage() {
   );
 }
 
-export default LibroPage;
+export default LibroView;

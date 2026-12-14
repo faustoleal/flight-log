@@ -4,7 +4,7 @@ import Header from "../ui/Header";
 import HorizontalBarChart from "../ui/HorizontalBarChart";
 import { Panel } from "../ui/Panel";
 
-const AnalyticsPage = () => {
+const AnalyticsView = () => {
   return (
     <section className="max-w-[1190px] m-auto px-[6%] py-[54px]">
       <Header
@@ -73,4 +73,4 @@ const AnalyticsPage = () => {
   );
 };
 
-export default AnalyticsPage;
+export default AnalyticsView;
