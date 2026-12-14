@@ -19,7 +19,7 @@ interface TextElementProps {
 const TH = ({ rowSpan, colSpan, children, className = "" }: TableHeadProps) => {
   return (
     <th
-      className={`py-[15px] px-[19px] text-[#9b9f9d] text-[9px] font-[Courier_New,monospace] tracking-[0.1em] border border-[var(--border)] ${className}`}
+      className={`py-[15px] px-[19px] text-center text-[#9b9f9d] text-[9px] font-[Courier_New,monospace] tracking-[0.1em] border border-[var(--border)] ${className}`}
       rowSpan={rowSpan}
       colSpan={colSpan}
     >
@@ -30,11 +30,11 @@ const TH = ({ rowSpan, colSpan, children, className = "" }: TableHeadProps) => {
 
 const TD = ({ children, className = "" }: TextElementProps) => {
   return (
-    <th
-      className={`py-[17px] px-[19px] text-[#647078] border border-[#eeece7] ${className}`}
+    <td
+      className={`py-[17px] px-[19px] text-[#647078] text-[9px] font-[Courier_New,monospace] tracking-[0.1em] border border-[#eeece7] ${className}`}
     >
       {children}
-    </th>
+    </td>
   );
 };
 
