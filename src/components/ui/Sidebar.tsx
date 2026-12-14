@@ -20,9 +20,16 @@ export const navItems = [
   { id: "analytics", route: "/analisis", label: "Analítica", icon: BarChart3 },
 ];
 
-const Sidebar = () => {
+interface SidebarProps {
+  isOpen: boolean;
+  onCloseMenu: () => void;
+}
+
+const Sidebar = ({ isOpen, onCloseMenu }: SidebarProps) => {
   return (
-    <aside className="w-[246px] bg-[#172737] text-[#edf1ef] flex flex-col px-[18px] pt-[27px] pb-[18px]">
+    <aside
+      className={`${isOpen ? "flex" : "hidden"} w-[246px] bg-sidebar text-sidebar-foreground min-[800px]:flex flex-col px-[18px] pt-[27px] pb-[18px]`}
+    >
       <div className="flex items-center gap-3 px-3 pb-8">
         <div className="grid place-items-center w-[35px] h-[35px] border border-[#c19352] text-[#d4a35d] rotate-[-12deg]">
           <Plane size={19} />
@@ -34,15 +41,15 @@ const Sidebar = () => {
           </span>
         </div>
         <button
-          className="border-0 bg-transparent text-[#152333]"
-          //onClick={() => setOpen(false)}
+          className="border-0 bg-transparent text-primary min-[800px]:text-foreground"
+          onClick={onCloseMenu}
           aria-label="Cerrar menú"
         >
           <X size={18} />
         </button>
       </div>
       <div className="border-t border-b border-[#30404c] px-2 py-4 flex items-center gap-2 relative">
-        <div className="w-[34px] h-[34px] grid place-items-center rounded-full bg-[#c49a5a] text-[#fffaf1] text-[11px] font-[Courier_New,monospace]">
+        <div className="w-[34px] h-[34px] grid place-items-center rounded-full bg-[#c49a5a] text-primary-foreground text-[11px] font-mono">
           AM
         </div>
         <div>
