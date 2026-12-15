@@ -2,21 +2,21 @@ import { Sparkles, Plus } from "lucide-react";
 
 const HomeView = () => {
   return (
-    <section className="min-h-[calc(-73px_+_100vh)]  bg-[#e9e5dc] relative overflow-hidden px-[9%] pb-[38px] pt-[clamp(50px,9vw,105px)] after:absolute after:right-[5%] after:top-[32%] after:rotate-90 after:content-['FLIGHT_RECORD_/_005'] after:font-['Courier_New',monospace] after:text-[10px] after:tracking-[0.22em] after:text-[#c9c4b8]">
+    <section className="min-h-[calc(-73px_+_100vh)]  bg-[#e9e5dc] relative overflow-hidden px-[9%] pb-[38px] pt-[clamp(50px,9vw,105px)] after:absolute after:right-[5%] after:top-[32%] after:rotate-90 after:content-['FLIGHT_RECORD_/_005'] after:font-mono after:text-[10px] after:tracking-[0.22em] after:text-[#c9c4b8]">
       <div className="max-w-[440px] relative z-1">
-        <span className="flex items-center gap-[7px] text-[#ba8235] text-[10px] font-[Courier_New,monospace] tracking-[0.14em]">
+        <span className="flex items-center gap-[7px] text-primary text-[10px] font-mono tracking-mono">
           <Sparkles size={14} /> TU BITÁCORA DIGITAL
         </span>
-        <h1 className="font-['Georgia',serif] font-normal leading-[0.9] text-[clamp(52px,7vw,88px)] text-[#203548] tracking-[-0.07em] my-[27px] mx-0">
+        <h1 className="font-serif font-normal leading-[0.9] text-[clamp(52px,7vw,88px)] text-foreground tracking-[-0.07em] my-[27px] mx-0">
           El cielo es
           <br />
-          <em className="text-[#b98239] font-italic">tu cuaderno.</em>
+          <em className="text-primary font-italic">tu cuaderno.</em>
         </h1>
-        <p className="max-w-[340px] text-[#77807f] text-[14px] leading-[1.65]">
+        <p className="max-w-[340px] text-muted-foreground text-[14px] leading-[1.65]">
           Registra cada despegue, descubre tus patrones de vuelo y mantén tu
           progreso siempre a la vista.
         </p>
-        <button className="border-0 bg-[#b9853d] text-[#fffaf1] py-3 px-[17px] inline-flex items-center gap-2 text-xs rounded-[3px] shadow-[0_4px_12px_#b9853d26] mt-5 hover:bg-[#a97430]">
+        <button className="border-0 bg-primary text-primary-foreground py-3 px-[17px] inline-flex items-center gap-2 text-xs rounded-[3px] shadow-[0_4px_12px_#b9853d26] mt-5 hover:bg-ring">
           <Plus size={17} /> Registrar nuevo vuelo
         </button>
       </div>
@@ -36,30 +36,30 @@ const HomeView = () => {
       </div>
       <div className="absolute bottom-[30px] left-[9%] right-[9%] flex gap-[60px] border-t border-[#d3cec3] pt-[19px]">
         <div>
-          <span className="block text-[#526467] text-[9px] font-[Courier_New,monospace] tracking-[0.1em]">
+          <span className="block text-foreground text-[9px] font-mono tracking-[0.1em]">
             HORAS REGISTRADAS
           </span>
-          <strong className="block text-[#526467] text-[17px] font-[Georgia,serif] font-normal mt-2">
+          <strong className="block text-foreground text-[17px] font-serif font-normal mt-2">
             369
-            <span className="inline text-[#a97d42] text-xs font-[Arial]">
+            <span className="inline text-ring text-xs font-[Arial]">
               h
             </span>{" "}
           </strong>
         </div>
         <div>
-          <span className="block text-[#526467] text-[9px] font-[Courier_New,monospace] tracking-[0.1em]">
+          <span className="block text-foreground text-[9px] font-mono tracking-[0.1em]">
             VUELOS ESTE AÑO
           </span>
-          <strong className="block text-[#526467] text-[17px] font-[Georgia,serif] font-normal mt-2">
+          <strong className="block text-foreground text-[17px] font-serif font-normal mt-2">
             96
           </strong>
         </div>
         <div>
-          <span className="block text-[#526467] text-[9px] font-[Courier_New,monospace] tracking-[0.1em]">
+          <span className="block text-foreground text-[9px] font-mono tracking-[0.1em]">
             RUTA MÁS VOLADA
           </span>
-          <strong className="block text-[#526467] text-[17px] font-[Georgia,serif] font-normal mt-2">
-            ATE <small className="text-[#b98239] text-[15px]">→</small> PER
+          <strong className="block text-foreground text-[17px] font-serif font-normal mt-2">
+            ATE <small className="text-ring text-[15px]">→</small> PER
           </strong>
         </div>
       </div>

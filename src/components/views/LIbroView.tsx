@@ -282,10 +282,10 @@ export function LibroView() {
       {formOpen && <HorasForm />}
 
       <div className="flex gap-[10px] mb-[13px] my-2">
-        <div className="flex-1 m-w-[330px] flex gap-[9px] items-center py-[10px] px-[13px] border border-[var(--border)] bg-[var(--card)] text-[#929795]">
+        <div className="flex-1 m-w-[330px] flex gap-[9px] items-center py-[10px] px-[13px] border border-border bg-card text-muted-foreground">
           <Search size={16} />
           <input
-            className="border-0 outline-none bg-transparent w-full text-xs text-[var(--foreground)]"
+            className="border-0 outline-none bg-transparent w-full text-xs text-foreground"
             placeholder="Buscar aeropuerto, avión..."
           />
         </div>
@@ -293,7 +293,7 @@ export function LibroView() {
           <CalendarDays size={16} /> 2024 <ChevronRight size={15} />
         </button>
       </div>
-      <div className="bg-[var(--card)] border border-[var(--border)] overflow-x-auto">
+      <div className="bg-card border border-border overflow-x-auto">
         <Table>
           <thead>
             <tr>
@@ -380,7 +380,7 @@ export function LibroView() {
             ))}
           </tbody>
         </Table>
-        <div className="flex items-center justify-between py-[17px] px-[19px] text-[#9a9d9b] text-[10px] font-[Courier_New,monospace] border-top border-[var(--border)] pagination">
+        <div className="flex items-center justify-between py-[17px] px-[19px] text-muted-foreground text-[10px] font-mono border-top border-border pagination">
           <span>Mostrando 15 de 24 vuelos</span>
           <div className="flex gap-[5px]">
             <button disabled={page === 1} onClick={() => setPage(1)}>

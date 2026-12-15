@@ -17,7 +17,7 @@ const Views = ({ view }: AuthViewProps) => {
   const [openMenu, setOpenMenu] = useState<boolean>(false);
 
   return (
-    <main className="min-h-screen flex bg-[var(--background)]">
+    <main className="min-h-screen flex bg-background">
       <Sidebar isOpen={openMenu} onCloseMenu={() => setOpenMenu(false)} />
       <div className="flex-1 min-w-[0]">
         <Topbar onOpenMenu={() => setOpenMenu(true)} />

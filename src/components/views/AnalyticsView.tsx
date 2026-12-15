@@ -19,7 +19,7 @@ const AnalyticsView = () => {
               <Panel.Eyebrow>HORAS POR AÑO</Panel.Eyebrow>
               <Panel.H2>Tu evolución</Panel.H2>
             </div>
-            <span className="text-lg font-serif text-[#263a49]">
+            <span className="text-lg font-serif text-foreground">
               369h <small>total</small>
             </span>
           </Panel.Title>
@@ -35,7 +35,7 @@ const AnalyticsView = () => {
           <div className="flex items-center gap-[25px] mt-[34px]">
             <DoghnutChart />
             <ul className="list-none p-0 m-0 flex-1">
-              <li className="flex items-center gap-[7px] text-[#707b7e] text-[10px] py-[9px] border-b border-[#eceae5]">
+              <li className="flex items-center gap-[7px] text-[#707b7e] text-[10px] py-[9px] border-b border-border">
                 <i className="w-[7px] h-[7px] rounded-full bg-[#c19250]" />
                 LV-ABC{" "}
                 <b className="ml-auto text-[10px] font-['Courier_New'] text-[#364e5a]">

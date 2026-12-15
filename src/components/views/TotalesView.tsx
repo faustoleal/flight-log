@@ -19,7 +19,7 @@ const TotalesView = () => {
         title="Tus totales"
         subtitle=" Una vista general de tu experiencia de vuelo."
         button={
-          <button className="border border-[var(--border)] bg-[var(--card)] text-[#657076] text-[11px] py-0 px-[13px] flex items-center gap-2">
+          <button className="border border-border bg-card text-[#657076] text-[11px] py-0 px-[13px] flex items-center gap-2">
             <CalendarDays size={16} /> Todo el tiempo <ChevronRight size={15} />
           </button>
         }
@@ -58,14 +58,14 @@ const TotalesView = () => {
               <Panel.Eyebrow>PROGRESO</Panel.Eyebrow>
               <Panel.H2>Tu experiencia</Panel.H2>
             </div>
-            <span className="text-xs text-[#679477] font-[Courier_New,monospace]">
+            <span className="text-xs text-muted-foreground font-mono">
               +12.4%
             </span>
           </Panel.Title>
           <div className="mt-[25px]">
             <div className="flex justify-between text-[#657078] text-xs">
               <span>Vuelo solo</span>
-              <b className="text-[#324653] text-[11px] font-[Courier_New,monospace] font-normal">
+              <b className="text-muted-foreground text-[11px] font-mono font-normal">
                 162h 18m
               </b>
             </div>
@@ -76,7 +76,7 @@ const TotalesView = () => {
           <div className="mt-[25px]">
             <div className="flex justify-between text-[#657078] text-xs">
               <span>Con instructor</span>
-              <b className="text-[#324653] text-[11px] font-[Courier_New,monospace] font-normal">
+              <b className="text-muted-foreground text-[11px] font-mono font-normal">
                 86h 18m
               </b>
             </div>
@@ -99,18 +99,18 @@ const TotalesView = () => {
         <Panel className="!bg-[#e9e3d6] !border-[#e1d9c8]">
           <Panel.Eyebrow>RÉCORD PERSONAL</Panel.Eyebrow>
           <Panel.H2>Tu vuelo más largo</Panel.H2>
-          <strong className="block text-[#263a49] text-[48px] font-serif mt-[24px] mb-[5px] font-normal">
+          <strong className="block text-foreground text-[48px] font-serif mt-[24px] mb-[5px] font-normal">
             4h 12m
           </strong>
-          <span className="text-xs font-[Courier_New,monospace] text-[#718080]">
-            LEMD <small className="text-[#a77b3d]">→</small> LIRF
+          <span className="text-xs font-mono text-foreground">
+            LEMD <small className="text-primary">→</small> LIRF
           </span>
           <div className="h-[37px] flex items-center gap-2 mt-[28px] mb-[6px] ">
-            <div className="flex-1 h-[1px] bg-[#c2ad8d] relative" />
-            <div className="flex-1 h-[1px] bg-transparent border-t border-dashed border-[#b18550] relative" />
-            <div className="flex-1 h-[1px] bg-[#c2ad8d] relative" />
+            <div className="flex-1 h-[1px] bg-primary relative" />
+            <div className="flex-1 h-[1px] bg-transparent border-t border-dashed border-primary relative" />
+            <div className="flex-1 h-[1px] bg-primary relative" />
           </div>
-          <small className="text-[10px] text-[#98958b]">
+          <small className="text-[10px] text-muted-foreground">
             14 de agosto, 2023 · Airbus A320
           </small>
         </Panel>

@@ -12,7 +12,7 @@ const AuthView = ({ mode }: AuthViewProps) => {
   const isRegister = mode === "register";
 
   return (
-    <main className="min-h-screen bg-[var(--background)] text-foreground md:grid md:grid-cols-[0.9fr_1.1fr]">
+    <main className="min-h-screen bg-background text-foreground md:grid md:grid-cols-[0.9fr_1.1fr]">
       <section className="flex min-h-[250px] flex-col justify-between gap-10 bg-sidebar px-6 py-7 text-sidebar-foreground sm:px-10 sm:py-9 md:min-h-screen md:px-12 md:py-10">
         <Link
           className="flex w-fit items-center gap-3"

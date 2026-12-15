@@ -67,11 +67,11 @@ const AvionesView = () => {
       />
       {formOpen && <AvionForm />}
 
-      <div className="flex items-center justify-between border-b border-[#ddd9d0] pb-3">
-        <h2 className="text-sm font-semibold tracking-wide text-[#354553]">
+      <div className="flex items-center justify-between border-b border-border pb-3">
+        <h2 className="text-sm font-semibold tracking-wide text-foreground">
           AERONAVES REGISTRADAS
         </h2>
-        <span className="font-mono text-xs text-[#77818a]">
+        <span className="font-mono text-xs text-muted-foreground">
           {aircraft.length.toString().padStart(2, "0")} EN FLOTA
         </span>
       </div>
@@ -81,7 +81,7 @@ const AvionesView = () => {
           {aircraft.map((plane) => (
             <article
               key={plane.matricula}
-              className="group overflow-hidden rounded-xl border border-[#ddd9d0] bg-[#fffefa] shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md"
+              className="group overflow-hidden rounded-xl border border-border bg-card shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md"
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-[#e9e5dc]">
                 <Image
@@ -91,32 +91,34 @@ const AvionesView = () => {
                   sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
                   className="object-cover transition duration-500 group-hover:scale-[1.03]"
                 />
-                <span className="absolute left-4 top-4 rounded-full border border-white/60 bg-[#172737]/85 px-3 py-1.5 font-mono text-[10px] tracking-[0.16em] text-white">
+                <span className="absolute left-4 top-4 rounded-full border border-white/60 bg-foreground/85 px-3 py-1.5 font-mono text-[10px] tracking-[0.16em] text-white">
                   {plane.matricula}
                 </span>
               </div>
               <div className="p-5">
-                <p className="font-mono text-[10px] tracking-wider text-[#899198]">
+                <p className="font-mono text-[10px] tracking-wider text-muted-foreground">
                   AERONAVE
                 </p>
-                <h3 className="mt-1 truncate text-base font-semibold text-[#203548]">
+                <h3 className="mt-1 truncate text-base font-semibold text-foreground">
                   {plane.nombre}
                 </h3>
                 <div className="mt-4 grid grid-cols-2 gap-3">
                   <div className="min-w-0">
-                    <p className="font-mono text-[10px] tracking-wider text-[#899198]">
+                    <p className="font-mono text-[10px] tracking-wider text-muted-foregorund">
                       POTENCIA
                     </p>
-                    <p className="mt-1 text-sm font-semibold text-[#354553]">
+                    <p className="mt-1 text-sm font-semibold text-foreground">
                       {plane.potencia}{" "}
-                      <span className="font-normal text-[#77818a]">HP</span>
+                      <span className="font-normal text-muted-foreground">
+                        HP
+                      </span>
                     </p>
                   </div>
                   <div className="min-w-0">
-                    <p className="font-mono text-[10px] tracking-wider text-[#899198]">
+                    <p className="font-mono text-[10px] tracking-wider text-muted-foregroun">
                       CLASE
                     </p>
-                    <p className="mt-1 truncate text-sm font-semibold text-[#354553]">
+                    <p className="mt-1 truncate text-sm font-semibold text-foreground">
                       {plane.clase}
                     </p>
                   </div>
@@ -126,11 +128,11 @@ const AvionesView = () => {
           ))}
         </div>
       ) : (
-        <div className="rounded-xl border border-dashed border-[#c9c4b8] bg-[#fffefa] px-6 py-12 text-center">
-          <h2 className="font-serif text-2xl text-[#203548]">
+        <div className="rounded-xl border border-dashed border-border bg-card px-6 py-12 text-center">
+          <h2 className="font-serif text-2xl text-foreground">
             Todavía no tienes aviones
           </h2>
-          <p className="mt-2 text-sm text-[#77818a]">
+          <p className="mt-2 text-sm text-muted-foreground">
             Añade la primera aeronave para empezar tu flota.
           </p>
         </div>
