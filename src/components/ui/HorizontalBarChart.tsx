@@ -54,7 +54,7 @@ const HorizontalBarChart = () => {
   };
 
   return (
-    <div className="h-[220px] border-b border-[#dedbd4] flex items-end justify-around gap-[15px] mt-[29px] py-0 px-5 bg-[repeating-linear-gradient(to_top,_transparent,_transparent_43px,#efede8_44px)]">
+    <div className="h-[220px] border-b border-border flex items-end justify-around gap-[15px] mt-[29px] py-0 px-5 bg-[repeating-linear-gradient(to_top,_transparent,_transparent_43px,#efede8_44px)]">
       <Bar data={data} options={options} />
     </div>
   );

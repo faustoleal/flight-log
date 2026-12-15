@@ -19,7 +19,7 @@ const Title = ({ children }: TitleProps) => {
 
 const Eyebrow = ({ children }: TextElementProps) => {
   return (
-    <span className="flex items-center gap-[7px] text-[#ba8235] text-[10px] font-[Courier_New,monospace] tracking-[0.14em]">
+    <span className="flex items-center gap-[7px] text-ring text-[10px] font-mono tracking-mono">
       {children}
     </span>
   );
@@ -35,9 +35,7 @@ const H2 = ({ children }: TextElementProps) => {
 
 const Panel = ({ children, className = "" }: PanelProps) => {
   return (
-    <section
-      className={`bg-[var(--card)] border border-[var(--border)] p-6 ${className}`}
-    >
+    <section className={`bg-card border border-border p-6 ${className}`}>
       {children}
     </section>
   );
