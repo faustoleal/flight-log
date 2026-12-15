@@ -1,8 +1,6 @@
 import {
   Plane,
   X,
-  Settings2,
-  CircleHelp,
   ShieldCheck,
   Compass,
   Table2,
