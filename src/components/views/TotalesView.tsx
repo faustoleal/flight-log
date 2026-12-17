@@ -10,6 +10,7 @@ import {
 import TotalCard from "../ui/TotalCard";
 import { Panel } from "../ui/Panel";
 import Header from "../ui/Header";
+import Button from "../ui/Button";
 
 const TotalesView = () => {
   return (
@@ -19,9 +20,9 @@ const TotalesView = () => {
         title="Tus totales"
         subtitle=" Una vista general de tu experiencia de vuelo."
         button={
-          <button className="border border-border bg-card text-[#657076] text-[11px] py-0 px-[13px] flex items-center gap-2">
+          <Button>
             <CalendarDays size={16} /> Todo el tiempo <ChevronRight size={15} />
-          </button>
+          </Button>
         }
       />
       <div className="grid grid-cols-4 gap-[13px]">

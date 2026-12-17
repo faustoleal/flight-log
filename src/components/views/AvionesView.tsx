@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Plus, X } from "lucide-react";
 import Header from "../ui/Header";
 import AvionForm from "../forms/avionForm";
+import Button from "../ui/Button";
 
 type Aircraft = {
   matricula: string;
@@ -53,16 +54,16 @@ const AvionesView = () => {
         title="Mis aviones"
         subtitle="Tu flota, lista para el próximo despegue."
         button={
-          <button
-            className="primary-btn inline-flex items-center justify-center gap-2"
-            type="button"
-            onClick={() => setFormOpen((open) => !open)}
+          <Button
+            isPrimary
+            additionalStyes="justify-center"
+            click={() => setFormOpen((open) => !open)}
             aria-expanded={formOpen}
             aria-controls="aircraft-form"
           >
             {formOpen ? <X size={17} /> : <Plus size={17} />}
             {formOpen ? "Cerrar formulario" : "Añadir avión"}
-          </button>
+          </Button>
         }
       />
       {formOpen && <AvionForm />}

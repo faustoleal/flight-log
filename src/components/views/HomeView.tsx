@@ -1,4 +1,5 @@
 import { Sparkles, Plus } from "lucide-react";
+import Button from "../ui/Button";
 
 const HomeView = () => {
   return (
@@ -16,9 +17,9 @@ const HomeView = () => {
           Registra cada despegue, descubre tus patrones de vuelo y mantén tu
           progreso siempre a la vista.
         </p>
-        <button className="border-0 bg-primary text-primary-foreground py-3 px-[17px] inline-flex items-center gap-2 text-xs rounded-[3px] shadow-[0_4px_12px_#b9853d26] mt-5 hover:bg-ring">
+        <Button isPrimary>
           <Plus size={17} /> Registrar nuevo vuelo
-        </button>
+        </Button>
       </div>
       <div className="absolute right-[7%] top-[15%] w-[min(43vw - 480px)]">
         <div className="w-[min(38vw,390px)] aspect-square mx-auto rounded-full border border-[#c9bda6] relative opacity-90 bg-[repeating-radial-gradient(circle,transparent_0_27%,#d7cfbf_27.3%_27.6%),linear-gradient(90deg,transparent_49.7%,#d7cfbf_50%,transparent_50.3%),linear-gradient(0deg,transparent_49.7%,#d7cfbf_50%,transparent_50.3%)]">

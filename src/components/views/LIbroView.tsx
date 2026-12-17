@@ -12,6 +12,7 @@ import {
 import Header from "../ui/Header";
 import { Table } from "../ui/Table";
 import HorasForm from "../forms/horasForm";
+import Button from "../ui/Button";
 
 const flights = [
   {
@@ -267,16 +268,16 @@ export function LibroView() {
         title="Mis vuelos"
         subtitle="Todos tus vuelos, en un solo lugar"
         button={
-          <button
-            className="primary-btn inline-flex items-center justify-center gap-2"
-            type="button"
-            onClick={() => setFormOpen((open) => !open)}
+          <Button
+            isPrimary
+            additionalStyes="justify-center"
+            click={() => setFormOpen((open) => !open)}
             aria-expanded={formOpen}
             aria-controls="horas-form"
           >
             {formOpen ? <X size={17} /> : <Plus size={17} />}
             {formOpen ? "Cerrar formulario" : "Añadir hora"}
-          </button>
+          </Button>
         }
       />
       {formOpen && <HorasForm />}
@@ -289,9 +290,9 @@ export function LibroView() {
             placeholder="Buscar aeropuerto, avión..."
           />
         </div>
-        <button className="filter-btn">
+        <Button>
           <CalendarDays size={16} /> 2024 <ChevronRight size={15} />
-        </button>
+        </Button>
       </div>
       <div className="bg-card border border-border overflow-x-auto">
         <Table>
