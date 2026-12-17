@@ -23,7 +23,7 @@ const initialAircraft: Aircraft[] = [
     modelo: "C-150",
     potencia: 100,
     clase: "MONT-T",
-    image: "/cessna-150",
+    image: "/cessna-150.jpg",
   },
   {
     matricula: "LV-DEF",
@@ -31,7 +31,7 @@ const initialAircraft: Aircraft[] = [
     modelo: "C-152",
     potencia: 110,
     clase: "MONT-T",
-    image: "/c-152.jfif",
+    image: "/c-152.jpg",
   },
   {
     matricula: "LV-GHI",
