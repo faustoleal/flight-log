@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronRight, LogOut, Menu } from "lucide-react";
+import Link from "next/link";
 
 interface TopbarProps {
   onOpenMenu: () => void;
@@ -32,12 +33,13 @@ const Topbar = ({ onOpenMenu }: TopbarProps) => {
           <span>Alex Martínez</span>
           <ChevronRight size={15} />
         </button>
-        <button
+        <Link
+          href={"/login"}
           className="text-muted-foreground border-l border-border pl-[18px]"
           aria-label="Cerrar sesión"
         >
           <LogOut size={17} />
-        </button>
+        </Link>
       </div>
     </header>
   );
