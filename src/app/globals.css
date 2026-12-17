@@ -50,33 +50,6 @@ button {
   cursor: pointer;
 }
 
-.primary-btn {
-  border: 0;
-  background: hsl(35, 50%, 48%);
-  color: #fffaf1;
-  padding: 12px 17px;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 12px;
-  border-radius: 3px;
-  box-shadow: 0 4px 12px #b9853d26;
-}
-.primary-btn:hover {
-  background: #a97430;
-}
-
-.filter-btn {
-  border: 1px solid var(--border);
-  background: var(--card);
-  color: #657076;
-  padding: 0 13px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 11px;
-}
-
 .pagination {
   display: flex;
   justify-content: space-between;
