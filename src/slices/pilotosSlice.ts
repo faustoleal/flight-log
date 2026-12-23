@@ -3,7 +3,7 @@ import axios from "axios";
 import { Piloto } from "../types/pilotos";
 import pilotosService from "../services/pilotos";
 import { setNotification } from "./notificationSlice";
-import { AppDispatch } from "../store";
+import { AppDispatch } from "../app/store";
 
 const initialState: Piloto[] = [];
 
@@ -11,11 +11,21 @@ const pilotosSlice = createSlice({
   name: "pilotos",
   initialState,
   reducers: {
+    setPilotos(_state, action: PayloadAction<Piloto[]>) {
+      return action.payload;
+    },
     appendPiloto(state, action: PayloadAction<Piloto>) {
       state.push(action.payload);
     },
   },
 });
+
+export const getPilotos = () => {
+  return async (dispatch: AppDispatch) => {
+    const pilotos = await pilotosService.getAll();
+    dispatch(setPilotos(pilotos));
+  };
+};
 
 export const createPiloto = (piloto: Piloto) => {
   return async (dispatch: AppDispatch) => {
@@ -47,5 +57,5 @@ export const createPiloto = (piloto: Piloto) => {
   };
 };
 
-export const { appendPiloto } = pilotosSlice.actions;
+export const { appendPiloto, setPilotos } = pilotosSlice.actions;
 export default pilotosSlice.reducer;

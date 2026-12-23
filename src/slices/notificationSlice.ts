@@ -1,5 +1,5 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { AppDispatch } from "../store";
+import { AppDispatch } from "../app/store";
 
 interface Notification {
   message: string;
