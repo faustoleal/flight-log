@@ -1,5 +1,7 @@
 "use client";
 
+import { useAppDispatch } from "@/src/app/store";
+import { logoutPiloto } from "@/src/slices/loginSlice";
 import { ChevronRight, LogOut, Menu } from "lucide-react";
 import Link from "next/link";
 
@@ -8,6 +10,8 @@ interface TopbarProps {
 }
 
 const Topbar = ({ onOpenMenu }: TopbarProps) => {
+  const dispatch = useAppDispatch();
+
   return (
     <header className="h-[73px] w-full flex items-center justify-between px-4 min-[800px]:px-[42px] border-b border-border bg-card">
       <div className="flex gap-3 items-center text-[#a2a4a0]  text-[10px] tracking-[0.08em] font-mono">
@@ -37,6 +41,7 @@ const Topbar = ({ onOpenMenu }: TopbarProps) => {
           href={"/login"}
           className="text-muted-foreground border-l border-border pl-[18px]"
           aria-label="Cerrar sesión"
+          onClick={() => dispatch(logoutPiloto())}
         >
           <LogOut size={17} />
         </Link>
