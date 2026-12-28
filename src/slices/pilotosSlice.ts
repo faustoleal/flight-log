@@ -1,6 +1,6 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 import axios from "axios";
-import { Piloto } from "../types/pilotos";
+import { NewPiloto, Piloto } from "../types";
 import pilotosService from "../services/pilotos";
 import { setNotification } from "./notificationSlice";
 import { AppDispatch } from "../app/store";
@@ -27,10 +27,14 @@ export const getPilotos = () => {
   };
 };
 
-export const createPiloto = (piloto: Piloto) => {
+export const createPiloto = (piloto: NewPiloto) => {
   return async (dispatch: AppDispatch) => {
     try {
-      const newPiloto = await pilotosService.create(piloto);
+      const newPiloto = await pilotosService.create({
+        name: piloto.name,
+        usuario: piloto.usuario,
+        password: piloto.password,
+      });
       dispatch(appendPiloto(newPiloto));
       dispatch(
         setNotification({
