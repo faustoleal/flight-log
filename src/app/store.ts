@@ -2,11 +2,13 @@ import { configureStore } from "@reduxjs/toolkit";
 import { useDispatch, useSelector } from "react-redux";
 import pilotosReducer from "../slices/pilotosSlice";
 import notificationReducer from "../slices/notificationSlice";
+import loginReducer from "../slices/loginSlice";
 
 export const store = configureStore({
   reducer: {
     pilotos: pilotosReducer,
     notification: notificationReducer,
+    login: loginReducer,
   },
 });
 
