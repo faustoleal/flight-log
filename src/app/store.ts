@@ -3,12 +3,14 @@ import { useDispatch, useSelector } from "react-redux";
 import pilotosReducer from "../slices/pilotosSlice";
 import notificationReducer from "../slices/notificationSlice";
 import loginReducer from "../slices/loginSlice";
+import avionesReducer from "../slices/avionesSlice";
 
 export const store = configureStore({
   reducer: {
     pilotos: pilotosReducer,
     notification: notificationReducer,
     login: loginReducer,
+    aviones: avionesReducer,
   },
 });
 
