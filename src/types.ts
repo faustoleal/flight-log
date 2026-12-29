@@ -15,3 +15,10 @@ export interface LoginData {
   usuario: string;
   password: string;
 }
+
+export interface Aviones {
+  matricula: string;
+  modelo: string;
+  potencia: string;
+  clase: string;
+}
